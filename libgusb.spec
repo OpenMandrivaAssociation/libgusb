@@ -8,10 +8,10 @@
 Summary:	GLib wrapper around libusb1
 Name:		libgusb
 Version:	0.4.9
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://gitorious.org/gusb/
+Url:		https://github.com/hughsie/libgusb
 Source0:	https://github.com/hughsie/libgusb/releases/download/%{version}/libgusb-%{version}.tar.xz
 # Old source
 #Source0:	http://people.freedesktop.org/~hughsient/releases/%{name}-%{version}.tar.xz
